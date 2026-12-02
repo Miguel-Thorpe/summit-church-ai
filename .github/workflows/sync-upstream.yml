@@ -1,0 +1,90 @@
+name: Sync skills from their authors
+
+# Every Monday, refresh the copied skills (deslop, superpowers, and the rest in
+# scripts/upstream.json) from their authors' repos. If the privacy scan passes,
+# commit to main. If anything fails, open an issue and change nothing.
+on:
+  schedule:
+    - cron: "17 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    # Only ever from main, so a run started on another branch can never push that branch into main.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false  # the author repos the sync clones never see the token
+
+      - name: Check the current copies are honest (each rebuilt at its recorded commit)
+        run: |
+          echo "BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          python3 -B scripts/sync-upstream.py --verify
+
+      - name: Refresh copied skills
+        run: python3 -B scripts/sync-upstream.py
+
+      - name: Rebuild bundles
+        run: bash scripts/build-bundle.sh
+
+      - name: Only copied-skill folders may change
+        run: |
+          git add -A
+          python3 -B - <<'EOF'
+          import json, subprocess, sys
+          m = json.load(open("scripts/upstream.json"))
+          allowed = [d for s in m["sources"] for d in [*s["items"].values(), *s["license"].values()]]
+          allowed += ["credits/upstream-lock.json", "summit-church-ai-bundle.md", "summit-church-ai-library.md"]
+          # Files a source installed before may be deleted (a source left the manifest or dropped a file).
+          old_lock = json.loads(subprocess.run(["git", "show", "HEAD:credits/upstream-lock.json"],
+                                               capture_output=True, text=True, check=True).stdout)
+          retired = {f for e in old_lock.values() for f in e.get("files", {})}
+          deleted = set(filter(None, subprocess.run(
+              ["git", "diff", "--cached", "--no-renames", "--diff-filter=D", "--name-only", "-z"],
+              capture_output=True, text=True, check=True).stdout.split("\0")))
+          out = subprocess.run(["git", "diff", "--cached", "--no-renames", "--name-only", "-z"],
+                               capture_output=True, text=True, check=True).stdout
+          bad = []
+          for path in filter(None, out.split("\0")):
+              if path in deleted and path in retired:
+                  continue
+              if not any(path == a or path.startswith(a.rstrip("/") + "/") for a in allowed):
+                  bad.append(path)
+          if bad:
+              print("Unexpected changes outside copied-skill folders:", *bad, sep="\n  ")
+              sys.exit(1)
+          EOF
+
+      - name: Privacy scan (patterns only; private names are checked locally before every manual commit)
+        run: python3 -B scripts/privacy-scan.py --ci
+
+      - name: Commit if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --cached --quiet; then echo "Already current."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync copied skills from their authors" -m "Sources and commits: credits/upstream-lock.json"
+          test "$(git rev-parse HEAD^)" = "$BASE"  # exactly one new commit on top of main
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
+
+      - name: Open an issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Skill sync failed $(date -u +%Y-%m-%d)" \
+            --body "The weekly sync stopped and changed nothing. Run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Usually a kit fix in scripts/patches/ no longer applies to the author's new version, or the privacy scan flagged new upstream text. Fix locally, run the sync, build, and scan, then push."

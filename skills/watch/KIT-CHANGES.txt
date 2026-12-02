@@ -1,0 +1,4 @@
+Copied from https://github.com/bradautomates/claude-video at commit 03ceb42f7fa2c4439aca01752118044baabffb8f.
+This kit changed these files from the author's version (each also says so at its top):
+  SKILL.md: long dashes replaced with commas
+Everything else in this folder is the author's file, unchanged. See credits/CREDITS.md.

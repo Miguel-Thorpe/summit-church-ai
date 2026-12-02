@@ -1,0 +1,2 @@
+discipleos/setup.md	2. Name: `DiscipleOS`. URL: `https://journeyos-soul-profile.fly.dev/mcp`. If Claude asks how to sign in, choose Sign in when needed and Register automatically.
+discipleos/setup.md	claude mcp add --transport http discipleos https://journeyos-soul-profile.fly.dev/mcp

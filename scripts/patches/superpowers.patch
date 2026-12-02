@@ -1,0 +1,43 @@
+diff --git a/skills/systematic-debugging/SKILL.md b/skills/systematic-debugging/SKILL.md
+index 0774acb..3b64d6f 100644
+--- a/skills/systematic-debugging/SKILL.md
++++ b/skills/systematic-debugging/SKILL.md
+@@ -272,7 +272,7 @@ If systematic investigation reveals issue is truly environmental, timing-depende
+ 3. Implement appropriate handling (retry, timeout, error message)
+ 4. Add monitoring/logging for future investigation
+ 
+-**But:** 95% of "no root cause" cases are incomplete investigation.
++**But:** before concluding there is no identifiable cause, recheck the investigation. "No root cause" usually means the investigation stopped early.
+ 
+ ## Supporting Techniques
+ 
+diff --git a/skills/using-superpowers/SKILL.md b/skills/using-superpowers/SKILL.md
+index fa5b007..ecfc40a 100644
+--- a/skills/using-superpowers/SKILL.md
++++ b/skills/using-superpowers/SKILL.md
+@@ -8,7 +8,7 @@ If you were dispatched as a subagent to execute a specific task, ignore this ski
+ </SUBAGENT-STOP>
+ 
+ <EXTREMELY-IMPORTANT>
+-If you think there is even a 1% chance a skill might apply to what you are doing, you ABSOLUTELY MUST invoke the skill.
++When a skill plainly matches what you are doing, invoke it before acting. Do not load a whole skill for a small question it only might touch: each one costs thousands of tokens.
+ 
+ IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE. YOU MUST USE IT.
+ 
+diff --git a/skills/using-superpowers/references/codex-tools.md b/skills/using-superpowers/references/codex-tools.md
+index 7f5e22a..44d0ccc 100644
+--- a/skills/using-superpowers/references/codex-tools.md
++++ b/skills/using-superpowers/references/codex-tools.md
+@@ -18,9 +18,9 @@ disagree.
+   `spawn_agent {fork_turns: "none"}`; the default `"all"` copies your
+   entire transcript into the child. On Codex 0.145+, role files under
+   `~/.codex/agents/` attach to isolated forks via `agent_type`.
+-  Full-history forks accept `model` and `reasoning_effort` overrides
+-  (only `agent_type` is refused there), isolated forks are the SDD
+-  default for context hygiene, not because overrides require them.
++  Whether a fork accepts `model` or `reasoning_effort` overrides varies
++  by version: follow the active tool schema, and if overrides are
++  refused on a full-history fork, use an isolated fork.
+ - **Fix rounds:** resume the implementer with `followup_task`, it
+   delivers your message, triggers a turn, and transparently reloads a
+   child the harness evicted. Never dispatch a fresh implementer on the

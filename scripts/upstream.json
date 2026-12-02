@@ -1,0 +1,140 @@
+{
+ "_about": "Skills copied from their authors' repos. scripts/sync-upstream.py refreshes them; a weekly GitHub Action runs it. Each source keeps its license in credits/licenses/.",
+ "code_suffixes": [
+  ".py",
+  ".sh",
+  ".bash",
+  ".zsh",
+  ".js",
+  ".mjs",
+  ".cjs",
+  ".ts",
+  ".tsx",
+  ".jsx",
+  ".json",
+  ".yaml",
+  ".yml",
+  ".toml",
+  ".cmd",
+  ".bat",
+  ".ps1",
+  ".rb",
+  ".go",
+  ".rs",
+  ".pl",
+  ".php",
+  ".lua",
+  ".swift",
+  ".java",
+  ".kt",
+  ".css",
+  ".html",
+  ".htm",
+  ".svg",
+  ".xml",
+  ".vue",
+  ".sql",
+  ".lock"
+ ],
+ "sources": [
+  {
+   "name": "superpowers",
+   "repo": "obra/superpowers",
+   "license": {
+    "LICENSE": "credits/licenses/superpowers-MIT.txt"
+   },
+   "strip_prefix": "superpowers:",
+   "items": {
+    "skills/brainstorming": "skills/brainstorming",
+    "skills/writing-plans": "skills/writing-plans",
+    "skills/executing-plans": "skills/executing-plans",
+    "skills/systematic-debugging": "skills/systematic-debugging",
+    "skills/verification-before-completion": "skills/verification-before-completion",
+    "skills/using-superpowers": "skills/using-superpowers",
+    "skills/writing-skills": "skills/writing-skills"
+   },
+   "exclude": [
+    "skills/systematic-debugging/test-*"
+   ],
+   "approved_licenses": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+   }
+  },
+  {
+   "name": "deslop",
+   "repo": "markmcnair/deslop",
+   "license": {
+    "LICENSE": "credits/licenses/deslop-MIT.txt"
+   },
+   "emdash": "marker",
+   "items": {
+    ".": "skills/deslop"
+   },
+   "exclude": [
+    ".github",
+    ".gitignore"
+   ],
+   "approved_licenses": {
+    "LICENSE": "14cb97ddc3f72dcdc108279bd709d945d301886e1b58b6eac4b96fe0b65745ee"
+   }
+  },
+  {
+   "name": "caveman",
+   "repo": "JuliusBrussee/caveman",
+   "license": {
+    "LICENSE": "credits/licenses/caveman-LICENSE.txt",
+    "NOTICE": "credits/licenses/caveman-NOTICE.txt",
+    "LICENSE-MIT": "credits/licenses/caveman-LICENSE-MIT.txt"
+   },
+   "items": {
+    "skills/caveman": "skills/caveman"
+   },
+   "approved_licenses": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE-MIT": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb",
+    "NOTICE": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129"
+   }
+  },
+  {
+   "name": "frontend-design",
+   "repo": "anthropics/claude-plugins-official",
+   "license": {
+    "plugins/frontend-design/LICENSE": "credits/licenses/frontend-design-Apache-2.0.txt"
+   },
+   "items": {
+    "plugins/frontend-design/skills/frontend-design": "skills/frontend-design"
+   },
+   "approved_licenses": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "plugins/frontend-design/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "plugins/frontend-design/skills/frontend-design/LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+   }
+  },
+  {
+   "name": "webapp-testing",
+   "repo": "anthropics/skills",
+   "license": {
+    "skills/webapp-testing/LICENSE.txt": "credits/licenses/webapp-testing-Apache-2.0.txt"
+   },
+   "items": {
+    "skills/webapp-testing": "skills/webapp-testing"
+   },
+   "approved_licenses": {
+    "skills/webapp-testing/LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+   }
+  },
+  {
+   "name": "claude-video",
+   "repo": "bradautomates/claude-video",
+   "license": {
+    "LICENSE": "credits/licenses/claude-video-MIT.txt"
+   },
+   "items": {
+    "skills/watch": "skills/watch"
+   },
+   "approved_licenses": {
+    "LICENSE": "add78957ea8124a8ae6eccd7a55c948543a9f32ea26917bf562b8cafacb01d3e"
+   }
+  }
+ ]
+}

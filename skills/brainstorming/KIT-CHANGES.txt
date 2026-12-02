@@ -1,0 +1,5 @@
+Copied from https://github.com/obra/superpowers at commit 22f0b463e7a5e579904dd6211a520321035526f7.
+This kit changed these files from the author's version (each also says so at its top):
+  SKILL.md: 'superpowers:' skill prefix removed
+  visual-companion.md: long dashes replaced with commas
+Everything else in this folder is the author's file, unchanged. See credits/CREDITS.md.

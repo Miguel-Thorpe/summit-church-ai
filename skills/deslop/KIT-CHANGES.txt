@@ -1,0 +1,4 @@
+Copied from https://github.com/markmcnair/deslop at commit 4a664dc91d50cd157f6b13c5dcd1ce6e47c95e3d.
+This kit changed these files from the author's version (each also says so at its top):
+  references/examples.md: long dashes in examples shown as [em dash]
+Everything else in this folder is the author's file, unchanged. See credits/CREDITS.md.

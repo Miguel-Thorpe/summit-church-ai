@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# deslop voice data: never commit real messages or a real profile
+skills/deslop/voice/voice-profile.md
+skills/deslop/voice/samples/
