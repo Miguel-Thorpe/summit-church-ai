@@ -1,6 +1,6 @@
 # Step 3: The interview
 
-For the AI: one question at a time. Skip any question your reading already answered, and say you are skipping it. If an answer is vague, ask one follow-up that makes it concrete ("Can you give me a recent example?"). Aim for 10 to 15 questions in total. Write down every answer; Steps 4 and 5 use them.
+For the AI: one question at a time. Skip any question Step 2 already answered (from the website, their documents, or connected tools), and say you are skipping it. Where Step 2 gave you a likely answer, propose it and ask them to confirm instead of asking cold, for example: "Your church's site lists [a ministry] on [a day]. Is that still right, and is it part of your role?" If an answer is vague, ask one follow-up that makes it concrete ("Can you give me a recent example?"). Aim for 10 to 15 questions in total. Write down every answer; Steps 4 and 5 use them.
 
 ## Core questions
 
@@ -18,9 +18,10 @@ For the AI: one question at a time. Skip any question your reading already answe
 9. How do you disciple people today, step by step? Which books, studies, or pathways do you use?
 10. How do you know discipleship is working? Which numbers or stories tell you, and how do they tie to the mission, strategy, and 2038 vision?
 11. What is coming up in the next three months (sermon series, campaigns, classes, retreats, holidays)?
-12. Do you do pastoral care or counseling? If yes: what does your church's policy say about notes, and what may I see? (Only conclusions go in your profile.)
-13. Who publishes to the website, the app, and social media, and can you post there yourself?
-14. Can you share three to five things you wrote and liked (an email, a guide, a post)? These teach me your voice.
+12. Which ministries, programs, or service lines do you run that are not on the website, or that work differently than it says? (Skip if Step 2 covered it.)
+13. Do you do pastoral care or counseling? If yes: what does your church's policy say about notes, and what may I see? (Only conclusions go in your profile.)
+14. Who publishes to the website, the app, and social media, and can you post there yourself?
+15. Can you share three to five things you wrote and liked (an email, a guide, a post)? These teach me your voice.
 
 ## Closing question
 

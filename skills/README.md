@@ -21,6 +21,7 @@ Skills copied from other authors are refreshed from their repos every week (see 
 | systematic-debugging | Anything broken or surprising: find the cause before fixing |
 | deslop | Anything people will read: remove machine-sounding writing (Mark McNair's, kept in sync with his repo) |
 | caveman | Very short replies, to save usage |
+| mind-styles | Rewording an invitation, announcement, or article so it lands with different kinds of thinkers (step-by-step, logical, relational, hands-on) |
 | writing-skills | Writing your own skill, for example a sermon-to-content skill in your church's voice |
 | using-superpowers | How the Superpowers skills work together |
 
@@ -31,6 +32,11 @@ Skills copied from other authors are refreshed from their repos every week (see 
 | frontend-design | Building a page or dashboard that should look designed, not templated |
 | webapp-testing | Testing a web page or dashboard you built, in a real browser (needs Python and Playwright) |
 | watch, watching-videos | Having the AI watch a video your church published (needs yt-dlp and ffmpeg) |
+
+## Installed as plugins (Claude Code)
+
+- **Superpowers** (Jesse Vincent): the full set of planning and checking methods, kept current by Claude Code. The kit keeps copies of the everyday ones for other apps.
+- **Document skills** (Anthropic): create and edit Word, PDF, PowerPoint, and Excel files. Installed from Anthropic's own marketplace in Phase 1; not copied into this kit.
 
 ## Notes
 

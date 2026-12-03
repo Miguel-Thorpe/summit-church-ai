@@ -30,13 +30,14 @@ The kit changes other authors' files as little as possible, and only in prose (`
 
 ## Written for this kit
 
-`working-protocol`, `model-routing`, `watching-videos`, and everything in `setup/`, `workflows/`, `discipleos/`, `website/`, `summit/`, and `best-practices/`. `summit/at-a-glance.md` quotes the Summit Church's public website, with the source linked.
+`working-protocol`, `model-routing`, `watching-videos`, `mind-styles`, and everything in `setup/`, `workflows/`, `discipleos/`, `website/`, `summit/`, and `best-practices/`. `summit/at-a-glance.md` quotes the Summit Church's public website, with the source linked. `mind-styles` follows Anthony Gregorc's mind styles model.
 
 ## Installed from the author (not copied)
 
 | Tool | What it does | How to get it |
 |---|---|---|
 | Superpowers plugin | The same Superpowers skills, kept current by Claude Code itself | `claude plugin install superpowers@claude-plugins-official` ([repo](https://github.com/obra/superpowers)) |
+| Anthropic document skills | Create and edit Word, PDF, PowerPoint, and Excel files | `claude plugin marketplace add anthropics/skills`, then `claude plugin install document-skills@anthropic-agent-skills` ([repo](https://github.com/anthropics/skills)) |
 | Planning Center connector | Lets Claude read Planning Center | Claude directory, or `https://mcp.planningcenteronline.com/mcp` ([help](https://help.planningcenter.com/en/151880-connect-ai-tools-to-planning-center.html)) |
 
 Check a repo's license before you copy anything from it.

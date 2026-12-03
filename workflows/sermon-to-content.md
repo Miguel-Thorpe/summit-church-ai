@@ -24,7 +24,8 @@ Also: the sermon page link on the church website, the series name, and the voice
 5. **Write the small group guide:** a 60-second recap, the passage, 5 to 7 discussion questions (observe, interpret, apply), one practice for the week, and a prayer prompt. See `study-guides.md` for the format.
 6. **Write the newsletter blurb:** 80 to 120 words and one link.
 7. **Deslop and voice check.** Run everything through the `deslop` skill in the church's or speaker's voice.
-8. **Hand off.** Put everything in one place (`work/sermons/YYYY-MM-DD-title-content.md`), list who publishes each piece (from their profile), and stop. Nothing is posted by the AI.
+8. **DiscipleOS library (optional).** If DiscipleOS is connected with permission to change the library, draft this message as a lesson in its series (draft the series first if it is new): title, date, speaker, passages, the video link from the church's own channel, and a two-sentence summary from step 2. Show it, and add it only on a yes. Read it back to confirm it landed.
+9. **Hand off.** Put everything in one place (`work/sermons/YYYY-MM-DD-title-content.md`), list who publishes each piece (from their profile), and stop. Apart from a library entry they approved in step 8, nothing is posted by the AI.
 
 ## Model and effort
 
@@ -32,11 +33,11 @@ Opus 5.5 at high effort for the core and the article, because it speaks for the 
 
 ## Make it weekly (Claude Code)
 
-A desktop scheduled task, Mondays or Tuesdays: "If a new sermon file is in work/sermons/inbox/, run workflows/sermon-to-content.md on it and leave the drafts. Publish nothing." Someone drops the manuscript or caption file into that folder each week.
+A desktop scheduled task, Mondays or Tuesdays: "If a new sermon file is in work/sermons/inbox/, run workflows/sermon-to-content.md on it and leave the drafts. Publish nothing, and leave the DiscipleOS library step for my yes." Someone drops the manuscript or caption file into that folder each week.
 
 ## Publishing
 
-The AI drafts; a person publishes to the website, the app, and social media. If the church's website has a blog or articles section, post one article a week, every week.
+The AI drafts; a person publishes to the website, the church app, and social media. The one exception is the DiscipleOS library entry in step 8, which the AI adds only after a yes. If the church's website has a blog or articles section, post one article a week, every week.
 
 The full search plan (keyword research, a weekly publishing system built for search, and Google Business Profile growth for every church) is part of Emprise Digital's SEO service. See `../seo/README.md`.
 

@@ -26,7 +26,8 @@ MY GAME PLAN (date)
    (a small table: workflow, model, effort, why)
 
 5. DiscipleOS
-   (what to set up first, using discipleos/setup.md, and who joins first)
+   (what is set up already, what you will set up next through the connection
+    with their yes on each item (discipleos/setup.md, Step 4), and who joins first)
 
 6. Your website
    (run the free digital audit in website/digital-audit.md; when)

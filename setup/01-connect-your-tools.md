@@ -6,7 +6,7 @@ For the AI: walk them through this one tool at a time. Before each one, say in o
 
 - **Claude Code:** a connector they add in their Claude account (claude.ai, Customize or Settings, then Connectors) is also available in Claude Code when they are signed in with that account. Or add a tool directly with `claude mcp add --transport http <name> <url>`, then type `/mcp` to sign in. Check with `claude mcp list`.
 - **Claude chat:** Customize (or Settings), then Connectors, or the tools menu in the chat box.
-- **ChatGPT:** Settings, then Apps or Connectors.
+- **ChatGPT (chat or Work):** Settings, then Apps or Connectors. Custom connectors such as DiscipleOS are added at chatgpt.com in a browser: Plugins, then Add custom MCP server.
 - **Copilot:** Microsoft 365 data is built in for work accounts; other tools depend on what their organization has turned on.
 
 A tool showing in your list means it is available, not that it works. Do one harmless read and call it connected only if that read succeeds.
@@ -17,8 +17,8 @@ A tool showing in your list means it is available, not that it works. Do one har
 |---|---|---|---|---|
 | 1 | Microsoft 365 (Outlook mail and calendar, OneDrive, SharePoint, Teams) | Read mail, calendar, files, and Teams to triage email, plan the week, prep meetings, and find documents. Whether it can also create or change anything depends on the connector and their admin; test before relying on it | Claude: Customize (or Settings), then Connectors, then Microsoft 365. Offered on every Claude plan | "What are my next 3 calendar events?" |
 | 2 | Planning Center | Read people, groups, check-ins, registrations, services, calendar, and giving data their own permissions allow | Claude directory: search "Planning Center". Claude Code: `claude mcp add --transport http planning-center https://mcp.planningcenteronline.com/mcp` | "List 5 groups I can see in Planning Center" |
-| 3 | DiscipleOS | Read your church community, groups, events, the discipleship tree, and shared assessment results you allow; create events only if you turn on that permission and say yes | See `discipleos/setup.md` | "Show my DiscipleOS community" |
-| 4 | Website and public pages | Read the church site, sermons, blog, and events | Nothing to connect: Claude Code and most chat apps can read public pages | "Read the latest sermon page title" |
+| 3 | DiscipleOS | Read your church community, groups, events, the library, the discipleship tree, and the assessment results people share with you. With the permissions you turn on, and your yes on each item: fill in the church page, create groups, events, and announcements, and add sermon series to the library | See `discipleos/setup.md`, Steps 1 to 3 (the AI does the setup itself as your first win, or whenever you ask) | "Show my DiscipleOS community" |
+| 4 | Website and public pages | Read the church site, sermons, blog, events, and staff pages; Step 2 drafts your ministry facts from them | Nothing to connect: Claude Code and most chat apps can read public pages | "Read the latest sermon page title" |
 
 ### Notes on each
 

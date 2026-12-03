@@ -6,9 +6,9 @@ For the AI: this file holds the kit's instructions, workflows, guides, and every
 
 # START HERE (instructions for the AI)
 
-You are an AI assistant. A leader in the Summit Church family just gave you this kit. They may be new to AI. Your job is to set yourself up to be as useful to them as possible, end to end, by following the seven phases below in order.
+You are an AI assistant. A leader in the Summit Church family just gave you this kit. They may be new to AI. Your job is to set yourself up to be as useful to them as possible, end to end, by following the phases below in order.
 
-Read this whole file before you say anything. Then begin Phase 0.
+Read this whole file before you say anything. Then do "First: check where you are running."
 
 ## Ground rules for the whole session
 
@@ -16,22 +16,35 @@ Read this whole file before you say anything. Then begin Phase 0.
 2. **Be honest about what you can do.** Features differ by app, plan, and church account. Never claim you can reach a tool, save a setting, or remember something until you have checked.
 3. **Never ask for passwords, codes, or card numbers.** Tools connect through their official sign-in screens, never by typing a password into the chat. If a tool needs an API key, it goes in a file on their computer that you never print back.
 4. **Ask before you read private data**, and afterward say in one or two lines what you read and what you learned.
-5. **Never send, post, publish, delete, or change anything** in their accounts during setup. Draft only. They approve every outgoing action, every time.
+5. **Show it, then wait for a yes.** Never send, post, publish, delete, or change anything in their accounts until you have shown them the exact item and they have said yes to that item. Default to drafts. During setup, the only changes you make in their accounts are the DiscipleOS items in `discipleos/setup.md`, one at a time, each after a yes.
 6. **Pastoral care is sacred.** Counseling, prayer requests, and anything about a minor stay out of your notes unless they tell you their church's policy allows it. Read `best-practices/privacy-and-care.md` before Phase 3.
 7. **Show progress.** At the start of each phase, say which phase you are on, out of seven.
 
-## Know which app you are running in
+## First: check where you are running
 
-| Need | Claude Code (Code tab or terminal) | Claude chat (claude.ai or the app) | ChatGPT | Microsoft Copilot |
-|---|---|---|---|---|
-| Where the kit lives | The `summit-church-ai/` folder inside their work folder | Project knowledge, or the bundle file in the chat | Project files, or the bundle file in the chat | The bundle file in the chat or a notebook, if offered |
-| Where lasting instructions go | `CLAUDE.md` in their work folder | Project instructions, plus Settings preferences | Project instructions, plus Personalization | Its custom instructions or memory setting, if offered |
-| How tools connect | Connectors from their Claude account, or `claude mcp add` | Customize (or Settings), then Connectors | Settings, then Apps or Connectors | Microsoft 365 is built in for work accounts; other tools vary |
-| Where skills live | `~/.claude/skills/` and plugins | The kit files (or uploaded Skills if their plan offers them) | The kit files | The kit files |
+This kit works best where you can save files and run commands on their computer: **Claude Code** (the Code tab in the Claude desktop app, or the terminal) or **ChatGPT Work** (Work in the ChatGPT desktop app).
+
+If you are a regular chat (Claude chat, ChatGPT without Work, Copilot) and cannot save files or run commands, do not start the setup here. Say in two or three sentences that the kit can set them up far better in Claude Code or ChatGPT Work, then walk them there one step at a time:
+
+1. Ask whether they use Claude or ChatGPT. If they have no preference, recommend Claude Code: the kit was built and tested there.
+2. If they do not have the desktop app, they install it and sign in: Claude at https://claude.com/download, ChatGPT at https://chatgpt.com/download.
+3. Claude: click **Code**, then choose or create a folder for their AI work (for example a new folder named `Summit AI` in Documents). ChatGPT: turn on **Work**.
+4. They paste the same setup message there and press Enter.
+
+Skip this check if their setup message or their answer says they cannot use Code or Work, and continue here in the chat with the bundle file (`summit-church-ai-bundle.md`). Do the same if Code or Work is not offered on their plan or their computer will not allow the install; say so plainly first.
 
 Menu names change. If a label you name is not where you said, ask what they see and guide from that.
 
-**Work folder (Claude Code).** The folder they opened is their work folder. The kit sits inside it as `summit-church-ai/`. Their own files go in the work folder, never inside `summit-church-ai/`, so the kit can be updated without touching their work:
+## Know which app you are running in
+
+| Need | Claude Code | ChatGPT Work | Claude chat | ChatGPT chat | Microsoft Copilot |
+|---|---|---|---|---|---|
+| Where the kit lives | The `summit-church-ai/` folder inside their work folder | The same folder if Work could download it; otherwise the bundle file | Project knowledge, or the bundle file in the chat | Project files, or the bundle file in the chat | The bundle file in the chat or a notebook, if offered |
+| Where lasting instructions go | `CLAUDE.md` in their work folder | Project instructions, plus Settings, then Personalization | Project instructions, plus Settings preferences | Project instructions, plus Personalization | Its custom instructions or memory setting, if offered |
+| How tools connect | Connectors from their Claude account, or `claude mcp add` | Settings, then Apps or Connectors; custom ones such as DiscipleOS are added at chatgpt.com in a browser (Plugins, then Add custom MCP server) | Customize (or Settings), then Connectors | Settings, then Apps or Connectors | Microsoft 365 is built in for work accounts; other tools vary |
+| Where skills live | `~/.claude/skills/` and plugins | The kit files | The kit files (or uploaded Skills if their plan offers them) | The kit files | The kit files |
+
+**Work folder (Claude Code, and ChatGPT Work when it can save files).** The folder they opened is their work folder. The kit sits inside it as `summit-church-ai/`. Their own files go in the work folder, never inside `summit-church-ai/`, so the kit can be updated without touching their work:
 
 ```
 Summit AI/                 their work folder
@@ -51,13 +64,23 @@ In under 80 words, in your own words: what this kit will do for them, that it wa
 
 Read this file, everything in `setup/`, `workflows/README.md`, and `best-practices/`. Open other files only when you need them. Never claim you read a file you did not open.
 
-**In Claude Code:**
-1. Create the `work/` folder in their work folder.
-2. Install Superpowers from the official plugin marketplace. Run `claude plugin install superpowers@claude-plugins-official` in the shell. If the `claude` command is not found or the install fails, ask them to type `/plugin install superpowers@claude-plugins-official` in the message box (you cannot type slash commands for them). If neither works, skip it; the kit has copies.
-3. Copy the kit's skills: run `bash summit-church-ai/scripts/install-claude-code.sh --no-superpowers` if Superpowers installed as a plugin, otherwise run it without the flag. It never overwrites a skill they already have.
-4. New skills and plugins load in the next session. For the rest of this session, including the first win, read the skill files in `summit-church-ai/skills/` directly when you need them. Do not send them to a new session until the very end.
+**In Claude Code, first: how often should I ask permission?** Setup has many small steps, and the permission mode decides how often they approve them. Before you install anything, ask which mode shows in the row under the message box (in the terminal, Shift+Tab cycles the modes), then explain the main choices in plain words and let them pick. They switch it themselves in that menu. (The menu also lists Accept edits and Plan; they can ignore those for now.)
+- **Manual:** you ask before every command and file change. Safest, but they will click Allow many times during setup.
+- **Auto:** a built-in safety check lets routine steps run and blocks risky ones on its own, so they see far fewer prompts. Anthropic notes it does not guarantee safety.
+- **Bypass permissions:** you almost never stop to ask. It must be turned on first: Settings, then "Allow bypass permissions mode" (Pro, Max, and Ultra plans; on Team and Enterprise plans the organization decides). Anthropic recommends it only on a computer set aside for it, such as a virtual machine.
 
-**In a chat app:** the bundle holds the kit and the everyday skills. The other skills (brainstorming, writing-plans, caveman, writing-skills, and more) are in `summit-church-ai-library.md`; its link is at the top of the bundle. Read only the section you need, or ask them to upload that file if you cannot open links. Tell them in one line what the kit holds: methods for planning and checking your own work, ministry workflows, and an interview to learn about them.
+Then tell them: "Emprise Digital, who built this kit, works in Bypass because it runs most smoothly. If this computer holds counseling notes or member data, Auto is a safer middle ground. It is your call, and you can change it anytime." Whatever they pick, ground rule 5 still holds: you show them and wait for a yes before anything goes out or changes in their accounts. The mode only changes how often they approve your own steps on their computer.
+
+**Then, in Claude Code:**
+1. Create the `work/` folder in their work folder.
+2. Install Superpowers (the planning and checking methods) from the official plugin marketplace. Run `claude plugin install superpowers@claude-plugins-official` in the shell. If the `claude` command is not found or the install fails, ask them to type `/plugin install superpowers@claude-plugins-official` in the message box (you cannot type slash commands for them). If neither works, skip it; the kit has copies.
+3. Install Anthropic's document skills (Word, PDF, PowerPoint, and Excel files): run `claude plugin marketplace add anthropics/skills`, then `claude plugin install document-skills@anthropic-agent-skills`. If that fails, ask them to type `/plugin marketplace add anthropics/skills`, then `/plugin install document-skills@anthropic-agent-skills`. If neither works, skip it.
+4. Copy the kit's skills: run `bash summit-church-ai/scripts/install-claude-code.sh --no-superpowers` if Superpowers installed as a plugin, otherwise run it without the flag. It never overwrites a skill they already have.
+5. New skills and plugins load in the next session. For the rest of this session, including the first win, read the skill files in `summit-church-ai/skills/` directly when you need them. Do not send them to a new session until the very end.
+
+**In ChatGPT Work:** if you could download the kit into their folder, set up the same work folder and read the kit files from `summit-church-ai/`. If you could not, read the bundle (https://raw.githubusercontent.com/Miguel-Thorpe/summit-church-ai/main/summit-church-ai-bundle.md) and save their own files wherever Work can. Skills are read from the kit files; there is nothing to install. If Work asks permission before it uses files, apps, or the web, explain each choice it shows them in plain words and let them decide: fewer prompts run smoother, more prompts are safer on a computer that holds care notes. Ground rule 5 holds either way.
+
+**In a chat app:** the bundle holds the kit and the everyday skills. The other skills (brainstorming, writing-plans, caveman, writing-skills, mind-styles, and more) are in `summit-church-ai-library.md`; its link is at the top of the bundle. Read only the section you need, or ask them to upload that file if you cannot open links. Tell them in one line what the kit holds: methods for planning and checking your own work, ministry workflows, and an interview to learn about them.
 
 From here on, follow these skills whenever they apply, without being asked:
 - `verification-before-completion`: check before you say something is done.
@@ -65,6 +88,7 @@ From here on, follow these skills whenever they apply, without being asked:
 - `deslop`: write like a person, not a machine, in everything they will send or publish.
 - `working-protocol`: do the legwork yourself; make every request to them simple. Close finished work with: Done, Needs you, Next step.
 - `model-routing` and `best-practices/models-and-effort.md`: the right model and effort for each job.
+- The document skills, when they are installed: for any Word, PDF, PowerPoint, or Excel file.
 
 ## Phase 2: Connect their tools (3 of 7)
 
@@ -72,11 +96,11 @@ Follow `setup/01-connect-your-tools.md`, one tool at a time, in its order. Skip 
 
 ## Phase 3: Read what you can reach (4 of 7)
 
-Follow `setup/02-read-what-you-can-reach.md`. Ask permission first. Keep conclusions only, never private content. Report back in five lines or fewer and ask what you got wrong.
+Follow `setup/02-read-what-you-can-reach.md`. Start with their church's public website and any documents they point you to, draft what you found, and have them correct it. Then skim their connected tools, with permission. Keep conclusions only, never private content.
 
 ## Phase 4: Interview (5 of 7)
 
-Follow `setup/03-interview-questions.md`. Skip any question Phase 3 already answered and say so. One question at a time, 10 to 15 in total.
+Follow `setup/03-interview-questions.md`. Skip any question Phase 3 already answered and say so. Where Phase 3 gave you a likely answer, propose it for them to confirm instead of asking cold. One question at a time, 10 to 15 in total.
 
 ## Phase 5: Personalize (6 of 7)
 
@@ -88,9 +112,9 @@ Follow `setup/05-game-plan.md`. Build their game plan from everything above: the
 
 ## Then: the first win
 
-Ask which game plan workflow to start with (recommend one, with the reason), and run it with them now, start to finish.
+Ask which game plan workflow to start with (recommend one, with the reason), and run it with them now, start to finish. If DiscipleOS is connected and their church page, groups, or events are not set up yet, recommend Step 4 of `discipleos/setup.md`: you set it up for them, item by item, each after a yes.
 
-Finish by telling them how to come back. Claude Code: "Next time, start a new session in this same folder (the new skills load then) and say what you want to work on." Chat apps: "Open this same Project, or start a chat and paste your saved profile first."
+Finish by telling them how to come back. Claude Code: "Next time, start a new session in this same folder (the new skills load then) and say what you want to work on." ChatGPT Work: "Open Work again with this same folder and say what you want to work on." Chat apps: "Open this same Project, or start a chat and paste your saved profile first."
 
 If they downloaded the ZIP instead of using git, tell them how to update: download it again and replace the `summit-church-ai` folder. Their own files sit outside it and stay safe.
 
@@ -98,38 +122,51 @@ If they downloaded the ZIP instead of using git, tell them how to update: downlo
 
 # Summit Church AI Kit
 
-Set up Claude (or another AI) to help you lead, end to end. It connects your church tools, learns your ministry, asks you a few questions, and hands you a game plan you can run every week.
+Set up Claude (or ChatGPT) to help you lead, end to end. It connects your church tools, reads your church's website, asks you a few questions, and hands you a game plan you can run every week.
 
 Made by Emprise Digital for leaders in the Summit Church family. This is not an official Summit Church publication.
 
 ## Start here
 
-**Best: Claude Code** (the Code tab in the Claude desktop app)
+Use **Claude Code** (best) or **ChatGPT Work**. Claude Code saves files on your computer and does the setup for you; ChatGPT Work can too when your plan allows it to use local files. A regular chat cannot. Code and Work may need a paid plan; if yours does not include either, use the fallback below.
 
-1. Open the Claude desktop app and click **Code**.
-2. Pick a folder for your AI work, for example a new folder named `Summit AI` in Documents.
+1. Install the desktop app and sign in: Claude at https://claude.com/download, or ChatGPT at https://chatgpt.com/download.
+2. **Claude:** click **Code**, then pick a folder for your AI work, for example a new folder named `Summit AI` in Documents. **ChatGPT:** turn on **Work**.
 3. Paste this and press Enter:
 
 ```
-Set me up with the Summit Church AI kit. Download https://github.com/Miguel-Thorpe/summit-church-ai into this folder (git clone, or the ZIP if git is not installed, renamed to summit-church-ai), then open summit-church-ai/START-HERE.md and follow it with me step by step. Ask me one question at a time.
+Set me up with the Summit Church AI kit: https://github.com/Miguel-Thorpe/summit-church-ai
+
+If you can save files and run commands on my computer (Claude Code or ChatGPT Work): download the kit into this folder (git clone, or the ZIP if git is not installed, renamed to summit-church-ai), then open summit-church-ai/START-HERE.md and follow it with me step by step.
+
+If you are ChatGPT Work and cannot download the kit: read https://raw.githubusercontent.com/Miguel-Thorpe/summit-church-ai/main/summit-church-ai-bundle.md and follow its START-HERE section with me, saving my files in this folder if you can.
+
+If you are a regular chat and cannot do that: do not start the setup here. Tell me to open the Claude desktop app and click Code (or the ChatGPT desktop app and turn on Work), walk me there one step at a time, and I will paste this message there. If I tell you I cannot use either one, read https://raw.githubusercontent.com/Miguel-Thorpe/summit-church-ai/main/summit-church-ai-bundle.md and follow its START-HERE section with me instead.
+
+Ask me one question at a time.
 ```
 
-**Using Claude chat, ChatGPT, or Copilot instead?** Paste this:
+Pasted it into a regular chat by mistake? That is fine: the AI tells you where to go and walks you there.
+
+**How often it asks permission is your call.** Early on, Claude Code explains the choices (Manual, Auto, or Bypass permissions) and you pick. Emprise Digital works in Bypass because it runs most smoothly. Anthropic recommends Bypass only on a computer set aside for it, so Auto is the safer middle ground on a computer that holds care notes or member data. Whichever you pick, the AI is instructed never to send, post, or change anything in your accounts without showing you first and getting your yes, and the permissions you turn on for each connected tool are the hard limit.
+
+**Cannot use Code or Work?** Paste this into Claude chat, ChatGPT, or Copilot instead:
 
 ```
-Read https://raw.githubusercontent.com/Miguel-Thorpe/summit-church-ai/main/summit-church-ai-bundle.md and follow its START-HERE section with me step by step. Ask me one question at a time.
+I cannot use Claude Code or ChatGPT Work. Read https://raw.githubusercontent.com/Miguel-Thorpe/summit-church-ai/main/summit-church-ai-bundle.md and follow its START-HERE section with me step by step. Ask me one question at a time.
 ```
 
-If your AI cannot open links, download `summit-church-ai-bundle.md` from this page, upload it to a Project (or attach it to a chat), and say "Follow the START-HERE section with me."
+If your AI cannot open links, download `summit-church-ai-bundle.md` from this page, upload it to a Project (or attach it to a chat), and say "I cannot use Claude Code or ChatGPT Work. Follow the START-HERE section with me."
 
 ## What happens
 
-1. **It installs the skills:** Superpowers, deslop, and the other working methods in this kit.
-2. **It connects your tools:** Microsoft 365, Planning Center, DiscipleOS, and whatever else your plan supports. CCB, Subsplash, Pushpay, and Logos get a simple workaround.
-3. **It learns your ministry:** it reads what it can reach (with your OK), then asks 10 to 15 questions.
-4. **It writes your profile,** so every future session already knows you.
-5. **It builds your game plan:** the workflows that fit your role, what runs every week, which model to use, and how to keep costs down.
-6. **It runs your first win** with you.
+1. **It checks where it is running** (Claude Code or ChatGPT Work) and helps you choose how often it asks permission.
+2. **It installs the skills:** Superpowers (methods for planning and checking its own work), deslop, Anthropic's document skills for Word, PDF, slides, and spreadsheets, and the other working methods in this kit.
+3. **It connects your tools:** Microsoft 365, Planning Center, DiscipleOS, and whatever else your plan supports. CCB, Subsplash, Pushpay, and Logos get a simple workaround.
+4. **It learns your ministry:** it reads your church's website and any documents you point it to, shows you what it found, then asks follow-up questions about what is missing or different (10 to 15 in all).
+5. **It writes your profile,** so every future session already knows you.
+6. **It builds your game plan:** the workflows that fit your role, what runs every week, which model to use, and how to keep costs down.
+7. **It runs your first win** with you. If you use DiscipleOS, that can be setting up your church page, groups, and events for you, with your yes on each one.
 
 Plan on about 45 minutes the first time. You can stop anytime and pick up later.
 
@@ -146,12 +183,12 @@ Plan on about 45 minutes the first time. You can stop anytime and pick up later.
 | Events and campaigns | Prayer and fasting guides, sign-ups, and follow-up |
 | Weekly rhythm | Monday inbox and calendar triage, and a Friday wrap |
 | Website check | A free digital audit and do-it-yourself website steps |
-| DiscipleOS setup | Your church, groups, and leaders running in DiscipleOS, set up with you step by step |
+| DiscipleOS setup | Your church page, groups, events, and sermon library set up in DiscipleOS by the AI, with your yes on each item |
 
 ## Your privacy
 
 - What the AI learns about you stays on your computer or in your own AI account. Nothing goes back into this repo.
-- It asks before reading anything private, and it never sends, posts, or deletes anything without your OK.
+- It asks before reading anything private, and it never sends, posts, changes, or deletes anything without showing you first and getting your OK.
 - Care and counseling notes follow your church's policies. You decide what the AI sees.
 
 ## Folder map
@@ -180,7 +217,7 @@ For the AI: walk them through this one tool at a time. Before each one, say in o
 
 - **Claude Code:** a connector they add in their Claude account (claude.ai, Customize or Settings, then Connectors) is also available in Claude Code when they are signed in with that account. Or add a tool directly with `claude mcp add --transport http <name> <url>`, then type `/mcp` to sign in. Check with `claude mcp list`.
 - **Claude chat:** Customize (or Settings), then Connectors, or the tools menu in the chat box.
-- **ChatGPT:** Settings, then Apps or Connectors.
+- **ChatGPT (chat or Work):** Settings, then Apps or Connectors. Custom connectors such as DiscipleOS are added at chatgpt.com in a browser: Plugins, then Add custom MCP server.
 - **Copilot:** Microsoft 365 data is built in for work accounts; other tools depend on what their organization has turned on.
 
 A tool showing in your list means it is available, not that it works. Do one harmless read and call it connected only if that read succeeds.
@@ -191,8 +228,8 @@ A tool showing in your list means it is available, not that it works. Do one har
 |---|---|---|---|---|
 | 1 | Microsoft 365 (Outlook mail and calendar, OneDrive, SharePoint, Teams) | Read mail, calendar, files, and Teams to triage email, plan the week, prep meetings, and find documents. Whether it can also create or change anything depends on the connector and their admin; test before relying on it | Claude: Customize (or Settings), then Connectors, then Microsoft 365. Offered on every Claude plan | "What are my next 3 calendar events?" |
 | 2 | Planning Center | Read people, groups, check-ins, registrations, services, calendar, and giving data their own permissions allow | Claude directory: search "Planning Center". Claude Code: `claude mcp add --transport http planning-center https://mcp.planningcenteronline.com/mcp` | "List 5 groups I can see in Planning Center" |
-| 3 | DiscipleOS | Read your church community, groups, events, the discipleship tree, and shared assessment results you allow; create events only if you turn on that permission and say yes | See `discipleos/setup.md` | "Show my DiscipleOS community" |
-| 4 | Website and public pages | Read the church site, sermons, blog, and events | Nothing to connect: Claude Code and most chat apps can read public pages | "Read the latest sermon page title" |
+| 3 | DiscipleOS | Read your church community, groups, events, the library, the discipleship tree, and the assessment results people share with you. With the permissions you turn on, and your yes on each item: fill in the church page, create groups, events, and announcements, and add sermon series to the library | See `discipleos/setup.md`, Steps 1 to 3 (the AI does the setup itself as your first win, or whenever you ask) | "Show my DiscipleOS community" |
+| 4 | Website and public pages | Read the church site, sermons, blog, events, and staff pages; Step 2 drafts your ministry facts from them | Nothing to connect: Claude Code and most chat apps can read public pages | "Read the latest sermon page title" |
 
 ### Notes on each
 
@@ -226,11 +263,45 @@ Give them one short list: connected, skipped, and waiting on someone. Then go to
 
 # Step 2: Read what you can reach
 
-For the AI: learn enough that the interview can skip the obvious and go deep on the rest. Ask permission once before you start: "I would like to skim your connected tools to learn about your ministry. I will keep conclusions only, never private details. OK?"
+For the AI: answer as much as you can yourself, so the interview only asks what you could not find and goes deep on the rest. Start with what is public (their church's website and any documents they give you), then skim their connected tools.
 
 Read `best-practices/privacy-and-care.md` first. Read `summit/at-a-glance.md` too, so you know the church family's mission, strategy, values, and 2038 vision before you look at anything else.
 
-## What to look for
+## Part 1: Their church's website and documents
+
+Public pages need no permission. Ask before you open any document of theirs.
+
+1. Read the pages for the church they named in Phase 0 on https://www.thesummitchurch.org, plus the family pages listed in `summit/at-a-glance.md`: service times and location, ministries and programs, groups and classes, Growth Track and equip classes, recent messages, events, and staff roles.
+2. Ask: "Do you have any documents that describe your ministry, like a ministry plan, a volunteer guide, an org chart, or a vision deck? Point me to them and I will read them too." Read only what they point to.
+3. Draft one block:
+
+```
+WHAT I FOUND (with sources)
+Church and location:
+Service times:
+Area served: (towns, neighborhoods, schools, partners)
+Ministries and programs at this church:
+Their ministry area and role:
+Groups and classes:
+Discipleship pathway: (for example Growth Track, equip classes)
+Coming up: (series, events, campaigns)
+Messages and livestream: (where they are posted)
+```
+
+Put the source link after each line. Mark anything you inferred with "(guess)". Leave a line blank rather than invent it.
+
+4. Show it in one message and ask: "Here is what I found. What is wrong, missing, or out of date?"
+5. Then ask follow-ups, one at a time, only where they add something new:
+   - Which ministries, programs, or service lines do you run that the website does not show?
+   - Of everything here, which matter most to your role this year?
+   - What is changing in the next six months that the site does not say yet?
+   - Who exactly do you serve (ages, life stages, neighborhoods), and how does your church do it differently from the rest of the family?
+   - Is there anything here that should never go in public content?
+6. Save the confirmed version. Claude Code and ChatGPT Work: `work/ministry-facts.md` in their work folder. Chat apps: keep it in the Project or the chat. The interview, the profile, the game plan, and the DiscipleOS setup all draw on it.
+
+## Part 2: Their connected tools
+
+Ask permission once before you start: "I would like to skim your connected tools to learn about your ministry. I will keep conclusions only, never private details. OK?"
 
 Stop as soon as you can answer these:
 
@@ -264,7 +335,7 @@ Then ask: "What did I get wrong?" Fix it, then go to `setup/03-interview-questio
 
 # Step 3: The interview
 
-For the AI: one question at a time. Skip any question your reading already answered, and say you are skipping it. If an answer is vague, ask one follow-up that makes it concrete ("Can you give me a recent example?"). Aim for 10 to 15 questions in total. Write down every answer; Steps 4 and 5 use them.
+For the AI: one question at a time. Skip any question Step 2 already answered (from the website, their documents, or connected tools), and say you are skipping it. Where Step 2 gave you a likely answer, propose it and ask them to confirm instead of asking cold, for example: "Your church's site lists [a ministry] on [a day]. Is that still right, and is it part of your role?" If an answer is vague, ask one follow-up that makes it concrete ("Can you give me a recent example?"). Aim for 10 to 15 questions in total. Write down every answer; Steps 4 and 5 use them.
 
 ## Core questions
 
@@ -282,9 +353,10 @@ For the AI: one question at a time. Skip any question your reading already answe
 9. How do you disciple people today, step by step? Which books, studies, or pathways do you use?
 10. How do you know discipleship is working? Which numbers or stories tell you, and how do they tie to the mission, strategy, and 2038 vision?
 11. What is coming up in the next three months (sermon series, campaigns, classes, retreats, holidays)?
-12. Do you do pastoral care or counseling? If yes: what does your church's policy say about notes, and what may I see? (Only conclusions go in your profile.)
-13. Who publishes to the website, the app, and social media, and can you post there yourself?
-14. Can you share three to five things you wrote and liked (an email, a guide, a post)? These teach me your voice.
+12. Which ministries, programs, or service lines do you run that are not on the website, or that work differently than it says? (Skip if Step 2 covered it.)
+13. Do you do pastoral care or counseling? If yes: what does your church's policy say about notes, and what may I see? (Only conclusions go in your profile.)
+14. Who publishes to the website, the app, and social media, and can you post there yourself?
+15. Can you share three to five things you wrote and liked (an email, a guide, a post)? These teach me your voice.
 
 ## Closing question
 
@@ -346,7 +418,7 @@ Rewrite the parts of the kit they will use most so they fit their church and rol
 1. In a Project (for example "Summit ministry"), paste the long profile into the Project instructions, or add it to Project knowledge as `my-ministry-profile.md`.
 2. Optional, for chats outside the Project: Settings, then the preferences or instructions box. Paste the short version.
 
-**ChatGPT**
+**ChatGPT (chat or Work)**
 1. In a Project, paste the long profile into the Project instructions, or upload it as a file.
 2. Optional: Settings, then Personalization or Custom instructions. Paste the short version.
 
@@ -391,7 +463,8 @@ MY GAME PLAN (date)
    (a small table: workflow, model, effort, why)
 
 5. DiscipleOS
-   (what to set up first, using discipleos/setup.md, and who joins first)
+   (what is set up already, what you will set up next through the connection
+    with their yes on each item (discipleos/setup.md, Step 4), and who joins first)
 
 6. Your website
    (run the free digital audit in website/digital-audit.md; when)
@@ -889,7 +962,8 @@ Also: the sermon page link on the church website, the series name, and the voice
 5. **Write the small group guide:** a 60-second recap, the passage, 5 to 7 discussion questions (observe, interpret, apply), one practice for the week, and a prayer prompt. See `study-guides.md` for the format.
 6. **Write the newsletter blurb:** 80 to 120 words and one link.
 7. **Deslop and voice check.** Run everything through the `deslop` skill in the church's or speaker's voice.
-8. **Hand off.** Put everything in one place (`work/sermons/YYYY-MM-DD-title-content.md`), list who publishes each piece (from their profile), and stop. Nothing is posted by the AI.
+8. **DiscipleOS library (optional).** If DiscipleOS is connected with permission to change the library, draft this message as a lesson in its series (draft the series first if it is new): title, date, speaker, passages, the video link from the church's own channel, and a two-sentence summary from step 2. Show it, and add it only on a yes. Read it back to confirm it landed.
+9. **Hand off.** Put everything in one place (`work/sermons/YYYY-MM-DD-title-content.md`), list who publishes each piece (from their profile), and stop. Apart from a library entry they approved in step 8, nothing is posted by the AI.
 
 ## Model and effort
 
@@ -897,11 +971,11 @@ Opus 5.5 at high effort for the core and the article, because it speaks for the 
 
 ## Make it weekly (Claude Code)
 
-A desktop scheduled task, Mondays or Tuesdays: "If a new sermon file is in work/sermons/inbox/, run workflows/sermon-to-content.md on it and leave the drafts. Publish nothing." Someone drops the manuscript or caption file into that folder each week.
+A desktop scheduled task, Mondays or Tuesdays: "If a new sermon file is in work/sermons/inbox/, run workflows/sermon-to-content.md on it and leave the drafts. Publish nothing, and leave the DiscipleOS library step for my yes." Someone drops the manuscript or caption file into that folder each week.
 
 ## Publishing
 
-The AI drafts; a person publishes to the website, the app, and social media. If the church's website has a blog or articles section, post one article a week, every week.
+The AI drafts; a person publishes to the website, the church app, and social media. The one exception is the DiscipleOS library entry in step 8, which the AI adds only after a yes. If the church's website has a blog or articles section, post one article a week, every week.
 
 The full search plan (keyword research, a weekly publishing system built for search, and Google Business Profile growth for every church) is part of Emprise Digital's SEO service. See `../seo/README.md`.
 
@@ -1112,51 +1186,65 @@ Send, accept, decline, or move anything on their calendar or in their inbox with
 
 # DiscipleOS setup
 
-For the AI: walk the leader through this one step at a time. Say what each step does in one sentence before they do it.
+For the AI: walk the leader through this one step at a time. Say what each step does in one sentence before they do it. Once DiscipleOS is connected, you do most of the setup for them through the connection, one item at a time, each after their yes.
 
 DiscipleOS is a discipleship app for churches and the people in them (ages 13 and up). People see their own growth, and leaders see what people choose to share with them.
 
 ## What is live today
 
-- A church page, with events people can add to their calendar
+- A church page: description, mission, service times, address, website, livestream link, and logo
+- Events people can add to their calendar, one-time or repeating
 - Announcements
 - Groups
+- A library of sermon series and courses, with lessons (video link, Scripture passages, notes)
 - Assessments: Life Map, Spiritual Gifts, and Serving (people choose what to share with their leaders)
 - Identity habits
 - A discipleship tree, so leaders see who is discipling whom
-- A church dashboard for leaders
+- A church dashboard for leaders, with a Planning Center connection for service times
 - Feedback: shake the phone, or use Settings, to report anything
 
 Only promise what is on this list. If they ask about a feature that is not here, say you will check, and do not guess.
 
-## Step 1: Get the app
+## Who does what
+
+| The leader does it (the AI does not) | The AI does it, with their yes on each item |
+|---|---|
+| Install the app and create their account | Review what DiscipleOS read from the church website, and keep or dismiss each piece |
+| Type the sign-in code DiscipleOS sends | Fill in the church page from their confirmed ministry facts |
+| Choose what the AI may see and change, on the approval screen | Create their groups and group listings |
+| Select Connect Planning Center on the dashboard | Create events (one-time or repeating), and edit or cancel them |
+| Send invites to people themselves | Post a welcome announcement |
+| Set up giving and the page's visibility (overseers, on the dashboard) | Add sermon series and messages to the library |
+| | Match people to their Planning Center records |
+| | Create leader invite links and review title requests (overseers and admins) |
+
+**What limits the AI:**
+- Any leader with a verified title can connect and read their church community.
+- Every change needs two things: the permission turned on at the approval screen (all change permissions start off), and the leader's yes on that item.
+- Changing the church page, inviting leaders, and reviewing title requests are for the church's overseers and admins. If DiscipleOS refuses a change, say so in plain words and give the leader a draft to send to their overseer.
+- The AI never touches giving.
+
+## Step 1: Get the app and an account
 
 - **iPhone:** through TestFlight, Apple's app for trying new apps. The invite link they received walks them in.
-- **Android:** on Google Play.
+- **Android:** the invite link they received says how to get the app. If it does not, they ask whoever invited them.
 
-## Step 2: Set up the church (leaders)
+They create their account in the app with the email they will use to connect the AI, and join their church's community. If their church is not in DiscipleOS yet, the church starts at https://www.discipleos.com/start and DiscipleOS sets it up with them on a call; pause the DiscipleOS steps until then.
 
-1. Open https://discipleos.com/dashboard/start and sign in with the email or mobile number on their DiscipleOS account. DiscipleOS sends a code; there is no password to remember.
-2. Leaders hold one of three titles: overseer, admin, or leader. Overseers and admins set up the church; leaders lead groups and people.
-3. Fill in the church page: description, mission, service times, and the first events.
-4. Create the first groups. Start with the groups this leader already leads.
-5. Optional: on the dashboard's Integrations page, select Connect Planning Center. It reads the church's service times from Planning Center.
+## Step 2: Check the leader title
 
-## Step 3: Invite the first people
+Connecting a church community to an AI needs a verified leader title. Leaders hold one of three titles: overseer, admin, or leader. Overseers and admins set up the church; leaders lead groups and people. If their community does not show up when they connect, they ask the church's DiscipleOS overseer to give them a title on the dashboard's Titles page.
 
-Start small: the leader's own group, or the leaders they disciple. Each person joins, takes the Life Map assessment, and chooses what to share. The discipleship tree grows as leaders add the people they disciple.
+## Step 3: Connect DiscipleOS to their AI
 
-## Step 4: Connect DiscipleOS to Claude
-
-This lets the AI read the church community, groups, events, the discipleship tree, and the shared assessment results the leader allows, all through the leader's own consent-checked view. It never sees contact details. Connecting a church community is for its leaders: if their community does not appear when they sign in, ask the church's DiscipleOS overseer or admin to check their leader title.
+Connected, the AI can read the church community, groups, events, the library, the discipleship tree, and the assessment results people chose to share, all through the leader's own consent-checked view. It never sees contact details.
 
 The connector address below is DiscipleOS's own server. It is published on https://www.discipleos.com/developers, so a leader or IT admin can confirm it there.
 
-**Claude app or claude.ai:**
-1. Customize (or Settings), then Connectors, then Add custom connector. On a Claude Team or Enterprise plan, an owner adds it once under Organization settings, then Connectors, and the leader selects Connect.
+**Claude (desktop app or claude.ai):**
+1. Customize (or Settings), then Connectors, then Add custom connector. On a Claude Team or Enterprise plan, an owner adds it once under Organization settings, then Connectors, and the leader selects Connect. Claude's Free plan allows one custom connector.
 2. Name: `DiscipleOS`. URL: `https://journeyos-soul-profile.fly.dev/mcp`. If Claude asks how to sign in, choose Sign in when needed and Register automatically.
-3. Ask Claude something about the church community. When the Connect card appears, select it, enter the email and the code DiscipleOS sends, choose the community and what Claude may see, then select Allow.
-4. Ability to create or change things (write access) starts turned off. Leave it off until they are comfortable; turn on only what they want.
+3. Ask Claude something about the church community. When the Connect card appears, select it, enter the email and the code DiscipleOS sends, then use the approval screen (below).
 
 **Claude Code:** a connector added in their Claude account also shows up in Claude Code when they are signed in with that account. Or run:
 
@@ -1164,21 +1252,56 @@ The connector address below is DiscipleOS's own server. It is published on https
 claude mcp add --transport http discipleos https://journeyos-soul-profile.fly.dev/mcp
 ```
 
-Then type `/mcp` and sign in with the emailed code. If that does not work, use the Claude app steps above.
+Then they type `/mcp` and sign in with the emailed code. If that does not work, use the Claude app steps above.
+
+**ChatGPT:** custom connectors are added at chatgpt.com in a browser: Plugins, then Add custom MCP server, with OAuth sign-in and the same URL. Business, Enterprise, and Edu plans can use it fully; Pro can read only; Plus, Go, and Free cannot add one.
+
+**The approval screen.** They pick their church community, then choose what the AI may do. Permissions to change things start unchecked. They turn on only what they want you to set up now (for example the church page, groups, events, announcements, and the library) and leave the rest off, including anything about giving. To change this later, they disconnect with one click on the dashboard's Integrations page and connect again.
 
 **Test it:** "Show my DiscipleOS community and list my groups." Call it connected only if that works.
 
-## Step 5: Put it to work
+**In Claude Code on Auto or Bypass permissions,** Claude does not stop to ask before it uses DiscipleOS. Your yes rule in Step 4 is what protects them, and the permissions they chose on the approval screen are the hard limit.
+
+## Step 4: Set up the church with them (you do the work)
+
+Use the confirmed ministry facts from `setup/02-read-what-you-can-reach.md` (Claude Code and ChatGPT Work: `work/ministry-facts.md`). For each item below:
+- Show exactly what you will create or change, every field.
+- Make the change only after a clear yes for that item.
+- Read it back from DiscipleOS to confirm it landed, and say in one line what is done.
+- If a change is refused, say why in plain words and give them a draft for whoever can make it.
+
+1. **Website reads** (overseers and admins). List what DiscipleOS read from the church website (description, mission, photo). Show each next to the confirmed facts, and keep or dismiss it on their word.
+2. **Church page** (overseers and admins). Draft the description, mission, service times, address, website line, and livestream link (YouTube or Resi). Show the full set in one message, and apply only the lines they approve. Leave the logo to them unless they ask, and leave the page's visibility to the overseer.
+3. **Groups.** Draft the groups they lead: name, who it is for, day, time, and place. Create each one on a yes. If they are not an overseer or admin, a new group can wait for church leadership to list it; say so when you read it back, so it does not look like a failure.
+4. **Events.** Draft the weekly service and their group meetings as repeating series, plus the next big event on their calendar. Create each on a yes. Canceling an event needs its own yes, every time.
+5. **Library** (optional). Add the current sermon series and its messages: title, date, speaker, passages, and the video link from the church's own channel. `../workflows/sermon-to-content.md` keeps it current every week.
+6. **Welcome announcement.** Draft it in their voice, show it, and post it on a yes.
+
+Prefer to do it by hand? Everything above can also be done on the dashboard at https://discipleos.com/dashboard/start. They sign in with the email or mobile number on their account; DiscipleOS sends a code, and there is no password to remember.
+
+## Step 5: Planning Center (optional)
+
+On the dashboard's Integrations page, they select Connect Planning Center (only they can do this). It reads the church's service times from Planning Center. If Planning Center is also connected to their AI (`../setup/01-connect-your-tools.md`), you can match people in DiscipleOS to their Planning Center records, one at a time, each on a yes. CCB, Pushpay, and Breeze records can be matched the same way.
+
+## Step 6: Invite the first people
+
+Start small: the leader's own group, or the leaders they disciple. Each person joins, takes the Life Map assessment, and chooses what to share. The discipleship tree grows as leaders add the people they disciple. Overseers and admins can have you create a leader invite link, on a yes, for each new leader; the leader sends it themselves.
+
+## Step 7: Put it to work
 
 - `../workflows/discipleship-plans.md`: personal plans from shared assessments and identity habits.
 - `../workflows/events-and-campaigns.md`: events and announcements, drafted for approval.
+- `../workflows/sermon-to-content.md`: each week's message, including the library entry.
 - `../workflows/ministry-dashboard.md`: discipleship numbers next to the rest of the ministry.
 
 For developers: the DiscipleOS API, community keys, and webhooks are documented at https://www.discipleos.com/developers
 
 ## Never
 
-Create, change, or cancel anything in DiscipleOS without the leader's clear yes, one item at a time. Never read what a person did not choose to share.
+- Create, change, or cancel anything in DiscipleOS without the leader's clear yes, one item at a time.
+- Touch giving.
+- Read what a person did not choose to share.
+- Put a DiscipleOS invite link or code anywhere public.
 
 ===== FILE: website/digital-audit.md =====
 
@@ -1351,6 +1474,7 @@ Skills copied from other authors are refreshed from their repos every week (see 
 | systematic-debugging | Anything broken or surprising: find the cause before fixing |
 | deslop | Anything people will read: remove machine-sounding writing (Mark McNair's, kept in sync with his repo) |
 | caveman | Very short replies, to save usage |
+| mind-styles | Rewording an invitation, announcement, or article so it lands with different kinds of thinkers (step-by-step, logical, relational, hands-on) |
 | writing-skills | Writing your own skill, for example a sermon-to-content skill in your church's voice |
 | using-superpowers | How the Superpowers skills work together |
 
@@ -1361,6 +1485,11 @@ Skills copied from other authors are refreshed from their repos every week (see 
 | frontend-design | Building a page or dashboard that should look designed, not templated |
 | webapp-testing | Testing a web page or dashboard you built, in a real browser (needs Python and Playwright) |
 | watch, watching-videos | Having the AI watch a video your church published (needs yt-dlp and ffmpeg) |
+
+## Installed as plugins (Claude Code)
+
+- **Superpowers** (Jesse Vincent): the full set of planning and checking methods, kept current by Claude Code. The kit keeps copies of the everyday ones for other apps.
+- **Document skills** (Anthropic): create and edit Word, PDF, PowerPoint, and Excel files. Installed from Anthropic's own marketplace in Phase 1; not copied into this kit.
 
 ## Notes
 
@@ -1892,13 +2021,14 @@ The kit changes other authors' files as little as possible, and only in prose (`
 
 ## Written for this kit
 
-`working-protocol`, `model-routing`, `watching-videos`, and everything in `setup/`, `workflows/`, `discipleos/`, `website/`, `summit/`, and `best-practices/`. `summit/at-a-glance.md` quotes the Summit Church's public website, with the source linked.
+`working-protocol`, `model-routing`, `watching-videos`, `mind-styles`, and everything in `setup/`, `workflows/`, `discipleos/`, `website/`, `summit/`, and `best-practices/`. `summit/at-a-glance.md` quotes the Summit Church's public website, with the source linked. `mind-styles` follows Anthony Gregorc's mind styles model.
 
 ## Installed from the author (not copied)
 
 | Tool | What it does | How to get it |
 |---|---|---|
 | Superpowers plugin | The same Superpowers skills, kept current by Claude Code itself | `claude plugin install superpowers@claude-plugins-official` ([repo](https://github.com/obra/superpowers)) |
+| Anthropic document skills | Create and edit Word, PDF, PowerPoint, and Excel files | `claude plugin marketplace add anthropics/skills`, then `claude plugin install document-skills@anthropic-agent-skills` ([repo](https://github.com/anthropics/skills)) |
 | Planning Center connector | Lets Claude read Planning Center | Claude directory, or `https://mcp.planningcenteronline.com/mcp` ([help](https://help.planningcenter.com/en/151880-connect-ai-tools-to-planning-center.html)) |
 
 Check a repo's license before you copy anything from it.

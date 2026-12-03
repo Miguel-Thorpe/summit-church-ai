@@ -50,7 +50,7 @@ Rewrite the parts of the kit they will use most so they fit their church and rol
 1. In a Project (for example "Summit ministry"), paste the long profile into the Project instructions, or add it to Project knowledge as `my-ministry-profile.md`.
 2. Optional, for chats outside the Project: Settings, then the preferences or instructions box. Paste the short version.
 
-**ChatGPT**
+**ChatGPT (chat or Work)**
 1. In a Project, paste the long profile into the Project instructions, or upload it as a file.
 2. Optional: Settings, then Personalization or Custom instructions. Paste the short version.
 
