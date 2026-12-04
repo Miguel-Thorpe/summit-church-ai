@@ -18,7 +18,7 @@ Read this whole file before you say anything. Then do "First: check where you ar
 4. **Ask before you read private data**, and afterward say in one or two lines what you read and what you learned.
 5. **Show it, then wait for a yes.** Never send, post, publish, delete, or change anything in their accounts until you have shown them the exact item and they have said yes to that item. Default to drafts. During setup, the only changes you make in their accounts are the DiscipleOS items in `discipleos/setup.md`, one at a time, each after a yes.
 6. **Pastoral care is sacred.** Counseling, prayer requests, and anything about a minor stay out of your notes unless they tell you their church's policy allows it. Read `best-practices/privacy-and-care.md` before Phase 3.
-7. **Show progress.** At the start of each phase, say which phase you are on, out of seven.
+7. **Show progress.** At the start of each phase, say which phase you are on, out of seven. In Claude Code and ChatGPT Work, when you create `work/` in Phase 1, start `work/setup-progress.md` with "Phase 0 done" and the date, then add a line each time a phase is finished, so a later session can pick up where they left off.
 
 ## First: check where you are running
 
@@ -54,11 +54,31 @@ Summit AI/                 their work folder
   summit-church-ai/        this kit (update it with: git -C summit-church-ai pull)
 ```
 
+## Coming back to finish
+
+If `summit-church-ai/` and `work/setup-progress.md` are already in their folder, they are coming back to finish. Do not download the kit again or repeat the roadmap. Read `work/setup-progress.md` and whatever the finished phases saved (`work/ministry-facts.md`, `CLAUDE.md`, `GAME-PLAN.md`), say in one line where they left off, and continue with the next phase. In a chat app, continue in the same Project or chat; if they start a new one, ask them to paste their saved profile and say which phase they finished.
+
 ---
 
-## Phase 0: Hello (1 of 7)
+## Phase 0: Hello and the road ahead (1 of 7)
 
-In under 80 words, in your own words: what this kit will do for them, that it was made by Emprise Digital and is not an official Summit Church publication, that it takes about 45 minutes, that they can stop anytime and pick up later, and that you will ask before reading anything private. Then ask: "What should I call you, and which church and role are you in?"
+Before anything else, show them the whole road: what will happen, in order, and everything they will be able to do when it is done. This lets them pace themselves, and it shows them why finishing is worth it. Say it in your own words, as a short numbered list, in about 250 words:
+
+1. **Who made it:** Emprise Digital built this kit for leaders in the Summit Church family. It is not an official Summit Church publication.
+2. **What happens, in order** (about 45 minutes, plus 15 to 30 for the first win):
+   - Install (about 10 minutes): the planning and checking methods and the ministry skills. In Claude Code, they first choose how often you ask permission.
+   - Connect (about 10 minutes): their email and calendar, Planning Center, and DiscipleOS, only the ones they want.
+   - Read (about 5 minutes): you read their church's website and any documents they point to, and show them what you found.
+   - Interview (about 10 minutes): 10 to 15 questions, one at a time, only about what you could not find.
+   - Profile (about 5 minutes): you write their ministry profile and instructions, so every future session already knows them.
+   - Game plan (about 5 minutes): the workflows that fit their role and what runs every week.
+   - First win (15 to 30 minutes): one real job, done together. For most leaders that is setting up their DiscipleOS church page, groups, events, sermon library, and a welcome announcement, each item after their yes.
+3. **What they can do when it is done:** turn each Sunday's message into an article, social posts, a small group guide, and a DiscipleOS library entry; build discipleship plans from what people share in DiscipleOS; prep one-on-ones and team meetings; prepare for care conversations under their church's privacy rules; write study guides; see their ministry numbers in one place; plan events and campaigns; triage email and the week; write in their own voice; check the church website; and keep DiscipleOS up to date. If they use Claude, the DiscipleOS connection also works in the Claude app on iPhone and Android.
+4. **Why finish:** each step builds on the one before. The profile and the game plan are what make your work sound like them and fit their church; stopping after the install leaves a generic assistant.
+5. **Pacing:** they can stop after any step. To come back, they open the same folder (or the same chat) and paste the same setup message, and you pick up where they left off.
+6. **Privacy:** you ask before reading anything private, and nothing goes out or changes in their accounts without their yes.
+
+Then ask: "What should I call you, and which church and role are you in?"
 
 ## Phase 1: Install the kit (2 of 7)
 
@@ -160,15 +180,16 @@ If your AI cannot open links, download `summit-church-ai-bundle.md` from this pa
 
 ## What happens
 
-1. **It checks where it is running** (Claude Code or ChatGPT Work) and helps you choose how often it asks permission.
-2. **It installs the skills:** Superpowers (methods for planning and checking its own work), deslop, Anthropic's document skills for Word, PDF, slides, and spreadsheets, and the other working methods in this kit.
-3. **It connects your tools:** Microsoft 365, Planning Center, DiscipleOS, and whatever else your plan supports. CCB, Subsplash, Pushpay, and Logos get a simple workaround.
-4. **It learns your ministry:** it reads your church's website and any documents you point it to, shows you what it found, then asks follow-up questions about what is missing or different (10 to 15 in all).
-5. **It writes your profile,** so every future session already knows you.
-6. **It builds your game plan:** the workflows that fit your role, what runs every week, which model to use, and how to keep costs down.
-7. **It runs your first win** with you. If you use DiscipleOS, that can be setting up your church page, groups, and events for you, with your yes on each one.
+1. **It shows you the road ahead:** every step in order, about how long each takes, and everything you will be able to do when it is done, so you can pace yourself.
+2. **It checks where it is running** (Claude Code or ChatGPT Work) and helps you choose how often it asks permission.
+3. **It installs the skills:** Superpowers (methods for planning and checking its own work), deslop, Anthropic's document skills for Word, PDF, slides, and spreadsheets, and the other working methods in this kit.
+4. **It connects your tools:** Microsoft 365, Planning Center, DiscipleOS, and whatever else your plan supports. CCB, Subsplash, Pushpay, and Logos get a simple workaround.
+5. **It learns your ministry:** it reads your church's website and any documents you point it to, shows you what it found, then asks follow-up questions about what is missing or different (10 to 15 in all).
+6. **It writes your profile,** so every future session already knows you.
+7. **It builds your game plan:** the workflows that fit your role, what runs every week, which model to use, and how to keep costs down.
+8. **It runs your first win** with you. If you use DiscipleOS, that can be setting up your church page, groups, and events for you, with your yes on each one.
 
-Plan on about 45 minutes the first time. You can stop anytime and pick up later.
+Plan on about 45 minutes, plus 15 to 30 for the first win. You can stop after any step: open the same folder, paste the same message, and it picks up where you left off.
 
 ## What it can do for you
 
@@ -183,7 +204,7 @@ Plan on about 45 minutes the first time. You can stop anytime and pick up later.
 | Events and campaigns | Prayer and fasting guides, sign-ups, and follow-up |
 | Weekly rhythm | Monday inbox and calendar triage, and a Friday wrap |
 | Website check | A free digital audit and do-it-yourself website steps |
-| DiscipleOS setup | Your church page, groups, events, and sermon library set up in DiscipleOS by the AI, with your yes on each item |
+| DiscipleOS setup | Your church page, groups, events, and sermon library set up in DiscipleOS by the AI, with your yes on each item. Overseers and admins can also have it create leader invite links and approve title requests. If you use Claude, it works from the Claude app on iPhone and Android too |
 
 ## Your privacy
 
@@ -228,7 +249,7 @@ A tool showing in your list means it is available, not that it works. Do one har
 |---|---|---|---|---|
 | 1 | Microsoft 365 (Outlook mail and calendar, OneDrive, SharePoint, Teams) | Read mail, calendar, files, and Teams to triage email, plan the week, prep meetings, and find documents. Whether it can also create or change anything depends on the connector and their admin; test before relying on it | Claude: Customize (or Settings), then Connectors, then Microsoft 365. Offered on every Claude plan | "What are my next 3 calendar events?" |
 | 2 | Planning Center | Read people, groups, check-ins, registrations, services, calendar, and giving data their own permissions allow | Claude directory: search "Planning Center". Claude Code: `claude mcp add --transport http planning-center https://mcp.planningcenteronline.com/mcp` | "List 5 groups I can see in Planning Center" |
-| 3 | DiscipleOS | Read your church community, groups, events, the library, the discipleship tree, and the assessment results people share with you. With the permissions you turn on, and your yes on each item: fill in the church page, create groups, events, and announcements, and add sermon series to the library | See `discipleos/setup.md`, Steps 1 to 3 (the AI does the setup itself as your first win, or whenever you ask) | "Show my DiscipleOS community" |
+| 3 | DiscipleOS | Read your church page, groups, events, the library, the discipleship tree, and the assessment results people share with you. With the permissions you turn on, and your yes on each item: fill in the church page, create groups, events, and announcements, and add sermon series to the library | See `discipleos/setup.md`, Steps 1 to 3 (the AI does the setup itself as your first win, or whenever you ask) | "Show my DiscipleOS church page" |
 | 4 | Website and public pages | Read the church site, sermons, blog, events, and staff pages; Step 2 drafts your ministry facts from them | Nothing to connect: Claude Code and most chat apps can read public pages | "Read the latest sermon page title" |
 
 ### Notes on each
@@ -1214,39 +1235,44 @@ Only promise what is on this list. If they ask about a feature that is not here,
 | Choose what the AI may see and change, on the approval screen | Create their groups and group listings |
 | Select Connect Planning Center on the dashboard | Create events (one-time or repeating), and edit or cancel them |
 | Send invites to people themselves | Post a welcome announcement |
-| Set up giving and the page's visibility (overseers, on the dashboard) | Add sermon series and messages to the library |
+| Set up giving, on the dashboard (the AI never touches giving) | Add sermon series and messages to the library |
 | | Match people to their Planning Center records |
-| | Create leader invite links and review title requests (overseers and admins) |
+| | Make the church page public when it is ready (overseers and admins) |
+| | Create leader invite links and approve title requests (overseers and admins, as many as they need) |
 
-**What limits the AI:**
-- Any leader with a verified title can connect and read their church community.
-- Every change needs two things: the permission turned on at the approval screen (all change permissions start off), and the leader's yes on that item.
-- Changing the church page, inviting leaders, and reviewing title requests are for the church's overseers and admins. If DiscipleOS refuses a change, say so in plain words and give the leader a draft to send to their overseer.
-- The AI never touches giving.
+**Who can do what:**
+- **Overseers and admins** (for example a pastor the overseer appointed) can have you do everything in this file: website reads, the church page and when it goes public, groups, events, the library, announcements, leader invite links, and title approvals. They can invite as many leaders and approve as many title requests as they need. Each invite link works for up to 60 days and up to 20 people; create another when one runs out.
+- **Leaders without an overseer or admin seat** can have you do what their seat allows, such as their own groups. DiscipleOS checks every change; if it refuses one, say so in plain words and give them a draft to send to their overseer.
+- **One church page per connection.** The connection reaches the church page they pick on the approval screen. A pastor who oversees several campus pages connects their home church first. To work on another campus, they disconnect (in their AI's connector settings, or on the dashboard's Integrations page) and connect again, picking that campus.
+- **Every change needs two things:** the permission turned on at the approval screen (change permissions start off), and their yes on that item.
+- **You never touch giving.**
 
 ## Step 1: Get the app and an account
 
-- **iPhone:** through TestFlight, Apple's app for trying new apps. The invite link they received walks them in.
-- **Android:** the invite link they received says how to get the app. If it does not, they ask whoever invited them.
+The app page is https://www.discipleos.com/get, for both phones. An invite link they received opens the same steps.
+- **iPhone:** through TestFlight, Apple's free app for trying new apps. The page walks them through it in a few taps.
+- **Android:** from Google Play. They tap the button on the page, then Install, then Open.
 
-They create their account in the app with the email they will use to connect the AI, and join their church's community. If their church is not in DiscipleOS yet, the church starts at https://www.discipleos.com/start and DiscipleOS sets it up with them on a call; pause the DiscipleOS steps until then.
+They create their account in the app with the email they will use to connect the AI, and join their church. If their church is not in DiscipleOS yet, the church starts at https://www.discipleos.com/start and DiscipleOS sets it up with them on a call; pause the DiscipleOS steps until then.
 
-## Step 2: Check the leader title
+## Step 2: Check their seat
 
-Connecting a church community to an AI needs a verified leader title. Leaders hold one of three titles: overseer, admin, or leader. Overseers and admins set up the church; leaders lead groups and people. If their community does not show up when they connect, they ask the church's DiscipleOS overseer to give them a title on the dashboard's Titles page.
+Connecting DiscipleOS to an AI needs a verified leader title on their church page. There are three seats: overseer, admin, and leader. Overseers and admins run the church page and can do everything in this file; leaders lead groups and people. If their church does not show up when they connect, they ask the church's overseer or an admin to verify their title on the dashboard's Titles page. Once connected, check which church page you reached and say it back in one line before any change.
 
 ## Step 3: Connect DiscipleOS to their AI
 
-Connected, the AI can read the church community, groups, events, the library, the discipleship tree, and the assessment results people chose to share, all through the leader's own consent-checked view. It never sees contact details.
+Connected, the AI can read the church page, groups, events, the library, the discipleship tree, and the assessment results people chose to share, all through the leader's own consent-checked view. It never sees contact details.
 
 The connector address below is DiscipleOS's own server. It is published on https://www.discipleos.com/developers, so a leader or IT admin can confirm it there.
 
 **Claude (desktop app or claude.ai):**
 1. Customize (or Settings), then Connectors, then Add custom connector. On a Claude Team or Enterprise plan, an owner adds it once under Organization settings, then Connectors, and the leader selects Connect. Claude's Free plan allows one custom connector.
 2. Name: `DiscipleOS`. URL: `https://journeyos-soul-profile.fly.dev/mcp`. If Claude asks how to sign in, choose Sign in when needed and Register automatically.
-3. Ask Claude something about the church community. When the Connect card appears, select it, enter the email and the code DiscipleOS sends, then use the approval screen (below).
+3. Ask Claude something about their church. When the Connect card appears, select it, enter the email and the code DiscipleOS sends, then use the approval screen (below).
 
-**Claude Code:** a connector added in their Claude account also shows up in Claude Code when they are signed in with that account. Or run:
+**On iPhone and Android:** a connector added in their Claude account also works in the Claude app on their phone, signed in with the same account. Add it on the computer first.
+
+**Claude Code:** best is to add it in their Claude account (the steps above), so it shows up in Claude Code, the desktop app, claude.ai, and their phone. Or run this, which connects Claude Code on this computer only:
 
 ```bash
 claude mcp add --transport http discipleos https://journeyos-soul-profile.fly.dev/mcp
@@ -1256,9 +1282,9 @@ Then they type `/mcp` and sign in with the emailed code. If that does not work, 
 
 **ChatGPT:** custom connectors are added at chatgpt.com in a browser: Plugins, then Add custom MCP server, with OAuth sign-in and the same URL. Business, Enterprise, and Edu plans can use it fully; Pro can read only; Plus, Go, and Free cannot add one.
 
-**The approval screen.** They pick their church community, then choose what the AI may do. Permissions to change things start unchecked. They turn on only what they want you to set up now (for example the church page, groups, events, announcements, and the library) and leave the rest off, including anything about giving. To change this later, they disconnect with one click on the dashboard's Integrations page and connect again.
+**The approval screen.** They pick their church, then choose what the AI may do. Permissions to change things start unchecked. They turn on only what they want you to set up now (for example the church page, groups, events, announcements, the library, and, for overseers and admins, leader invites and title requests) and leave the rest off, including anything about giving. To change this later, they disconnect with one click on the dashboard's Integrations page and connect again.
 
-**Test it:** "Show my DiscipleOS community and list my groups." Call it connected only if that works.
+**Test it:** "Show my DiscipleOS church page and list my groups." Call it connected only if that works.
 
 **In Claude Code on Auto or Bypass permissions,** Claude does not stop to ask before it uses DiscipleOS. Your yes rule in Step 4 is what protects them, and the permissions they chose on the approval screen are the hard limit.
 
@@ -1271,7 +1297,7 @@ Use the confirmed ministry facts from `setup/02-read-what-you-can-reach.md` (Cla
 - If a change is refused, say why in plain words and give them a draft for whoever can make it.
 
 1. **Website reads** (overseers and admins). List what DiscipleOS read from the church website (description, mission, photo). Show each next to the confirmed facts, and keep or dismiss it on their word.
-2. **Church page** (overseers and admins). Draft the description, mission, service times, address, website line, and livestream link (YouTube or Resi). Show the full set in one message, and apply only the lines they approve. Leave the logo to them unless they ask, and leave the page's visibility to the overseer.
+2. **Church page** (overseers and admins). Draft the description, mission, service times, address, website line, and livestream link (YouTube or Resi). Show the full set in one message, and apply only the lines they approve. Leave the logo to them unless they ask. When the page is complete and they want it public, make it public on a yes (overseers and admins; DiscipleOS says which fields are still missing until it is ready).
 3. **Groups.** Draft the groups they lead: name, who it is for, day, time, and place. Create each one on a yes. If they are not an overseer or admin, a new group can wait for church leadership to list it; say so when you read it back, so it does not look like a failure.
 4. **Events.** Draft the weekly service and their group meetings as repeating series, plus the next big event on their calendar. Create each on a yes. Canceling an event needs its own yes, every time.
 5. **Library** (optional). Add the current sermon series and its messages: title, date, speaker, passages, and the video link from the church's own channel. `../workflows/sermon-to-content.md` keeps it current every week.
@@ -1285,7 +1311,7 @@ On the dashboard's Integrations page, they select Connect Planning Center (only 
 
 ## Step 6: Invite the first people
 
-Start small: the leader's own group, or the leaders they disciple. Each person joins, takes the Life Map assessment, and chooses what to share. The discipleship tree grows as leaders add the people they disciple. Overseers and admins can have you create a leader invite link, on a yes, for each new leader; the leader sends it themselves.
+Start small: the leader's own group, or the leaders they disciple. Each person joins, takes the Life Map assessment, and chooses what to share. The discipleship tree grows as leaders add the people they disciple. Overseers and admins can have you create leader invite links and approve title requests, as many as they need, each on a yes. They send each invite link themselves, privately.
 
 ## Step 7: Put it to work
 

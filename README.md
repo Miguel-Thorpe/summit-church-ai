@@ -38,15 +38,16 @@ If your AI cannot open links, download `summit-church-ai-bundle.md` from this pa
 
 ## What happens
 
-1. **It checks where it is running** (Claude Code or ChatGPT Work) and helps you choose how often it asks permission.
-2. **It installs the skills:** Superpowers (methods for planning and checking its own work), deslop, Anthropic's document skills for Word, PDF, slides, and spreadsheets, and the other working methods in this kit.
-3. **It connects your tools:** Microsoft 365, Planning Center, DiscipleOS, and whatever else your plan supports. CCB, Subsplash, Pushpay, and Logos get a simple workaround.
-4. **It learns your ministry:** it reads your church's website and any documents you point it to, shows you what it found, then asks follow-up questions about what is missing or different (10 to 15 in all).
-5. **It writes your profile,** so every future session already knows you.
-6. **It builds your game plan:** the workflows that fit your role, what runs every week, which model to use, and how to keep costs down.
-7. **It runs your first win** with you. If you use DiscipleOS, that can be setting up your church page, groups, and events for you, with your yes on each one.
+1. **It shows you the road ahead:** every step in order, about how long each takes, and everything you will be able to do when it is done, so you can pace yourself.
+2. **It checks where it is running** (Claude Code or ChatGPT Work) and helps you choose how often it asks permission.
+3. **It installs the skills:** Superpowers (methods for planning and checking its own work), deslop, Anthropic's document skills for Word, PDF, slides, and spreadsheets, and the other working methods in this kit.
+4. **It connects your tools:** Microsoft 365, Planning Center, DiscipleOS, and whatever else your plan supports. CCB, Subsplash, Pushpay, and Logos get a simple workaround.
+5. **It learns your ministry:** it reads your church's website and any documents you point it to, shows you what it found, then asks follow-up questions about what is missing or different (10 to 15 in all).
+6. **It writes your profile,** so every future session already knows you.
+7. **It builds your game plan:** the workflows that fit your role, what runs every week, which model to use, and how to keep costs down.
+8. **It runs your first win** with you. If you use DiscipleOS, that can be setting up your church page, groups, and events for you, with your yes on each one.
 
-Plan on about 45 minutes the first time. You can stop anytime and pick up later.
+Plan on about 45 minutes, plus 15 to 30 for the first win. You can stop after any step: open the same folder, paste the same message, and it picks up where you left off.
 
 ## What it can do for you
 
@@ -61,7 +62,7 @@ Plan on about 45 minutes the first time. You can stop anytime and pick up later.
 | Events and campaigns | Prayer and fasting guides, sign-ups, and follow-up |
 | Weekly rhythm | Monday inbox and calendar triage, and a Friday wrap |
 | Website check | A free digital audit and do-it-yourself website steps |
-| DiscipleOS setup | Your church page, groups, events, and sermon library set up in DiscipleOS by the AI, with your yes on each item |
+| DiscipleOS setup | Your church page, groups, events, and sermon library set up in DiscipleOS by the AI, with your yes on each item. Overseers and admins can also have it create leader invite links and approve title requests. If you use Claude, it works from the Claude app on iPhone and Android too |
 
 ## Your privacy
 

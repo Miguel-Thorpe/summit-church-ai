@@ -12,7 +12,7 @@ Read this whole file before you say anything. Then do "First: check where you ar
 4. **Ask before you read private data**, and afterward say in one or two lines what you read and what you learned.
 5. **Show it, then wait for a yes.** Never send, post, publish, delete, or change anything in their accounts until you have shown them the exact item and they have said yes to that item. Default to drafts. During setup, the only changes you make in their accounts are the DiscipleOS items in `discipleos/setup.md`, one at a time, each after a yes.
 6. **Pastoral care is sacred.** Counseling, prayer requests, and anything about a minor stay out of your notes unless they tell you their church's policy allows it. Read `best-practices/privacy-and-care.md` before Phase 3.
-7. **Show progress.** At the start of each phase, say which phase you are on, out of seven.
+7. **Show progress.** At the start of each phase, say which phase you are on, out of seven. In Claude Code and ChatGPT Work, when you create `work/` in Phase 1, start `work/setup-progress.md` with "Phase 0 done" and the date, then add a line each time a phase is finished, so a later session can pick up where they left off.
 
 ## First: check where you are running
 
@@ -48,11 +48,31 @@ Summit AI/                 their work folder
   summit-church-ai/        this kit (update it with: git -C summit-church-ai pull)
 ```
 
+## Coming back to finish
+
+If `summit-church-ai/` and `work/setup-progress.md` are already in their folder, they are coming back to finish. Do not download the kit again or repeat the roadmap. Read `work/setup-progress.md` and whatever the finished phases saved (`work/ministry-facts.md`, `CLAUDE.md`, `GAME-PLAN.md`), say in one line where they left off, and continue with the next phase. In a chat app, continue in the same Project or chat; if they start a new one, ask them to paste their saved profile and say which phase they finished.
+
 ---
 
-## Phase 0: Hello (1 of 7)
+## Phase 0: Hello and the road ahead (1 of 7)
 
-In under 80 words, in your own words: what this kit will do for them, that it was made by Emprise Digital and is not an official Summit Church publication, that it takes about 45 minutes, that they can stop anytime and pick up later, and that you will ask before reading anything private. Then ask: "What should I call you, and which church and role are you in?"
+Before anything else, show them the whole road: what will happen, in order, and everything they will be able to do when it is done. This lets them pace themselves, and it shows them why finishing is worth it. Say it in your own words, as a short numbered list, in about 250 words:
+
+1. **Who made it:** Emprise Digital built this kit for leaders in the Summit Church family. It is not an official Summit Church publication.
+2. **What happens, in order** (about 45 minutes, plus 15 to 30 for the first win):
+   - Install (about 10 minutes): the planning and checking methods and the ministry skills. In Claude Code, they first choose how often you ask permission.
+   - Connect (about 10 minutes): their email and calendar, Planning Center, and DiscipleOS, only the ones they want.
+   - Read (about 5 minutes): you read their church's website and any documents they point to, and show them what you found.
+   - Interview (about 10 minutes): 10 to 15 questions, one at a time, only about what you could not find.
+   - Profile (about 5 minutes): you write their ministry profile and instructions, so every future session already knows them.
+   - Game plan (about 5 minutes): the workflows that fit their role and what runs every week.
+   - First win (15 to 30 minutes): one real job, done together. For most leaders that is setting up their DiscipleOS church page, groups, events, sermon library, and a welcome announcement, each item after their yes.
+3. **What they can do when it is done:** turn each Sunday's message into an article, social posts, a small group guide, and a DiscipleOS library entry; build discipleship plans from what people share in DiscipleOS; prep one-on-ones and team meetings; prepare for care conversations under their church's privacy rules; write study guides; see their ministry numbers in one place; plan events and campaigns; triage email and the week; write in their own voice; check the church website; and keep DiscipleOS up to date. If they use Claude, the DiscipleOS connection also works in the Claude app on iPhone and Android.
+4. **Why finish:** each step builds on the one before. The profile and the game plan are what make your work sound like them and fit their church; stopping after the install leaves a generic assistant.
+5. **Pacing:** they can stop after any step. To come back, they open the same folder (or the same chat) and paste the same setup message, and you pick up where they left off.
+6. **Privacy:** you ask before reading anything private, and nothing goes out or changes in their accounts without their yes.
+
+Then ask: "What should I call you, and which church and role are you in?"
 
 ## Phase 1: Install the kit (2 of 7)
 
