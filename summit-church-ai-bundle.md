@@ -1280,9 +1280,15 @@ claude mcp add --transport http discipleos https://journeyos-soul-profile.fly.de
 
 Then they type `/mcp` and sign in with the emailed code. If that does not work, use the Claude app steps above.
 
-**ChatGPT:** custom connectors are added at chatgpt.com in a browser: Plugins, then Add custom MCP server, with OAuth sign-in and the same URL. Business, Enterprise, and Edu plans can use it fully; Pro can read only; Plus, Go, and Free cannot add one.
+**ChatGPT:** add it once at chatgpt.com in a browser, and it then shows up in the ChatGPT desktop app's Work tab too, under Plugins.
+1. In the left sidebar, open Plugins, then Add, then Add custom MCP server.
+2. Name: `DiscipleOS`. Server URL: `https://journeyos-soul-profile.fly.dev/mcp`. Authentication: OAuth.
+3. Tick "I understand and want to continue", then Create as a plugin, then Continue to DiscipleOS.
+4. Enter the email, then the code DiscipleOS sends, then use the approval screen (below).
 
-**The approval screen.** They pick their church, then choose what the AI may do. Permissions to change things start unchecked. They turn on only what they want you to set up now (for example the church page, groups, events, announcements, the library, and, for overseers and admins, leader invites and title requests) and leave the rest off, including anything about giving. To change this later, they disconnect with one click on the dashboard's Integrations page and connect again.
+Business, Enterprise, Edu, and Pro plans can add one (OpenAI says Pro can read only). Plus, Go, and Free cannot.
+
+**The approval screen.** They pick their church, then choose what the AI may do. If the list shows only groups they lead and not their church, they signed in with an email that has no overseer, admin, or leader title on the church page: go back to Step 2. Permissions to change things start unchecked. They turn on only what they want you to set up now (for example the church page, groups, events, announcements, the library, and, for overseers and admins, leader invites and title requests) and leave the rest off, including anything about giving. To change this later, they disconnect with one click on the dashboard's Integrations page and connect again.
 
 **Test it:** "Show my DiscipleOS church page and list my groups." Call it connected only if that works.
 
