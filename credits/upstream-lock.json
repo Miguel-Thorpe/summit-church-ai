@@ -1,7 +1,7 @@
 {
  "caveman": {
   "repo": "JuliusBrussee/caveman",
-  "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
   "files": {
    "credits/licenses/caveman-LICENSE-MIT.txt": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb",
    "credits/licenses/caveman-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -56,10 +56,10 @@
  },
  "frontend-design": {
   "repo": "anthropics/claude-plugins-official",
-  "commit": "e599fbcef8b361848e833ec5e3f5de10f450dac7",
+  "commit": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
   "files": {
    "credits/licenses/frontend-design-Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-   "skills/frontend-design/KIT-CHANGES.txt": "6489880b2f071d511fed2ffe1edcdddf4ce408bd20d8eaec66a28db1223937c6",
+   "skills/frontend-design/KIT-CHANGES.txt": "a079e845f83e9288e5c370893169bfd9f4ead39fa33d0ec4fa94b9cc06461e90",
    "skills/frontend-design/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
    "skills/frontend-design/LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
    "skills/frontend-design/SKILL.md": "007c738c644f4d8c25bebfd2da1ab7c63baa48a154096bea2c8306bb37015ed9"
@@ -124,7 +124,7 @@
  },
  "webapp-testing": {
   "repo": "anthropics/skills",
-  "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
   "files": {
    "credits/licenses/webapp-testing-Apache-2.0.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
    "skills/webapp-testing/LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",

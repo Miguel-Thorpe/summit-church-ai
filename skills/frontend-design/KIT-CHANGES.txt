@@ -1,4 +1,4 @@
-Copied from https://github.com/anthropics/claude-plugins-official at commit e599fbcef8b361848e833ec5e3f5de10f450dac7.
+Copied from https://github.com/anthropics/claude-plugins-official at commit c089d18a459b7dbe7f9bef0b72051eff412c5f80.
 This kit changed these files from the author's version (each also says so at its top):
   SKILL.md: long dashes replaced with commas
 Everything else in this folder is the author's file, unchanged. See credits/CREDITS.md.
